@@ -4,7 +4,7 @@ export default defineConfig({
   base: './',
   build: {
     target: 'es2022',
-    outDir: 'dist',
+    outDir: 'docs',
     sourcemap: true
   },
   test: {

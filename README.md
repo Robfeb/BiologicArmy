@@ -18,7 +18,7 @@ npm run dev
 - `npm run dev` — Start the Vite development server
 - `npm run typecheck` — Run strict TypeScript typechecking (`tsc --noEmit`)
 - `npm test` — Run the Vitest suite (`tests/`)
-- `npm run build` — Typecheck and build the production bundle into `dist/`
+- `npm run build` — Typecheck and build the production bundle into `docs/` (ready for GitHub Pages)
 
 ---
 
